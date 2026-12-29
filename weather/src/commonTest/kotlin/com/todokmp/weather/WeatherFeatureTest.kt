@@ -42,7 +42,9 @@ class WeatherFeatureTest {
         val fakeApi = object : WeatherApiService {
             override suspend fun fetchForecast(
                 latitude: Double,
-                longitude: Double
+                longitude: Double,
+                currentWeather: Boolean,
+                hourly: String
             ): OpenMeteoResponseDto {
                 return OpenMeteoResponseDto(
                     latitude = latitude,
@@ -81,7 +83,9 @@ class WeatherFeatureTest {
         val failingApi = object : WeatherApiService {
             override suspend fun fetchForecast(
                 latitude: Double,
-                longitude: Double
+                longitude: Double,
+                currentWeather: Boolean,
+                hourly: String
             ): OpenMeteoResponseDto {
                 throw IllegalStateException("Network unavailable")
             }

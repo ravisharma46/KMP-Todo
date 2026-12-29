@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		B10000010000000000000001 /* iOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000001 /* iOSApp.swift */; };
 		B10000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000002 /* ContentView.swift */; };
+		B10000010000000000000003 /* TodoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000006 /* TodoListView.swift */; };
+		B10000010000000000000004 /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000007 /* WeatherView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -17,6 +19,8 @@
 		F10000010000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F10000010000000000000004 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
 		F10000010000000000000005 /* TodoKmp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TodoKmp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000010000000000000006 /* TodoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListView.swift; sourceTree = "<group>"; };
+		F10000010000000000000007 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -44,6 +48,8 @@
 			children = (
 				F10000010000000000000001 /* iOSApp.swift */,
 				F10000010000000000000002 /* ContentView.swift */,
+				F10000010000000000000006 /* TodoListView.swift */,
+				F10000010000000000000007 /* WeatherView.swift */,
 				F10000010000000000000003 /* Info.plist */,
 			);
 			path = iosApp;
@@ -147,6 +153,8 @@
 			files = (
 				B10000010000000000000001 /* iOSApp.swift in Sources */,
 				B10000010000000000000002 /* ContentView.swift in Sources */,
+				B10000010000000000000003 /* TodoListView.swift in Sources */,
+				B10000010000000000000004 /* WeatherView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
